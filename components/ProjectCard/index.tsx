@@ -30,6 +30,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         hover:p-0        
         w-80
         h-full
+        break-inside-avoid
         "
     >
       <div

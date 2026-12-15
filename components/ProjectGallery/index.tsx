@@ -12,7 +12,8 @@ export default function ProjectGallery() {
 
   return (
     <section id="project-gallery" className="flex justify-center">
-      <div className="flex lg:flex-row justify-center flex-wrap gap-4 max-w-[1200px] text-center">
+      {/* <div className="flex lg:flex-row justify-center items-start flex-wrap gap-4 max-w-[1200px] text-center"> */}
+      <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
         {filteredProjects.map((project, i) => {
           return (
             <motion.div
