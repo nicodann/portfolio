@@ -4,9 +4,10 @@ import Header from "@/components/Header";
 import Nav from "@/components/Nav";
 import ProjectGallery from "@/components/ProjectGallery";
 import Resume from "@/components/Resume";
+import Contact from "@/components/Contact";
 import { useState } from "react";
 
-const resources = ["projects", "resume"];
+const resources = ["projects", "resume", "contact"];
 
 export default function MainPage() {
   const [selectedResource, setSelectedResource] = useState(resources[0]);
@@ -43,6 +44,7 @@ export default function MainPage() {
           <div style={{ minHeight: "100vh" }}>
             {selectedResource === "projects" && <ProjectGallery />}
             {selectedResource === "resume" && <Resume />}
+            {selectedResource === "contact" && <Contact />}
           </div>
         </div>
       </main>
