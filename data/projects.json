@@ -2,7 +2,10 @@
   {
     "name": "Colour Collector",
     "url": "https://colour-collector.netlify.app/",
-    "image_url": "/images/colour_collector_vert.png",
+    "image_url": {
+      "url": "/images/colour_collector_vert.png",
+      "orientation": "portrait"
+    },
     "github_url": [
       {
         "title": "Frontend code",

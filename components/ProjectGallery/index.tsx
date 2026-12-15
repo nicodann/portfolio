@@ -6,7 +6,7 @@ import ProjectBox from "../ProjectCard";
 import { motion } from "motion/react";
 
 export default function ProjectGallery() {
-  const projects: Project[] = projectsData;
+  const projects: Project[] = projectsData as Project[];
 
   const filteredProjects = projects.filter((project) => project.image_url);
 

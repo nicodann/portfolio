@@ -10,6 +10,15 @@ export default function ProjectCard({ project }: { project: Project }) {
         : project.github_url
       : "";
 
+  const isPortrait =
+    typeof project.image_url !== "string" &&
+    project.image_url.orientation === "portrait";
+
+  const imageSrc =
+    typeof project.image_url === "string"
+      ? project.image_url
+      : project.image_url.url;
+
   return (
     <div
       id="project_card_wrapper"
@@ -20,8 +29,8 @@ export default function ProjectCard({ project }: { project: Project }) {
         p-2
         hover:p-0        
         w-80
+        h-full
         "
-      // h-[500px]
     >
       <div
         id="project_card"
@@ -38,11 +47,13 @@ export default function ProjectCard({ project }: { project: Project }) {
           "
       >
         <a href={mainLink} target="_blank">
-          <div className="flex flex-col gap-4 text-black relative min-h-96">
+          <div className="flex flex-col place-items-center gap-4 text-black relative min-h-96">
             <h2>{project.name}</h2>
-            <div className="relative min-h-32">
+            <div
+              className={`relative ${isPortrait ? "w-3/4" : "w-full"} ${isPortrait ? "aspect-[9/16]" : "aspect-video"}`}
+            >
               <Image
-                src={project.image_url}
+                src={imageSrc}
                 alt={project.name}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
