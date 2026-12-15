@@ -5,7 +5,9 @@ export default function ProjectCard({ project }: { project: Project }) {
   const mainLink = project.url
     ? project.url
     : project.github_url
-      ? project.github_url
+      ? Array.isArray(project.github_url)
+        ? project.github_url[0]
+        : project.github_url
       : "";
 
   return (
@@ -18,8 +20,8 @@ export default function ProjectCard({ project }: { project: Project }) {
         p-2
         hover:p-0        
         w-80
-        h-[500px]
         "
+      // h-[500px]
     >
       <div
         id="project_card"
@@ -67,11 +69,20 @@ export default function ProjectCard({ project }: { project: Project }) {
             )}
           </div>
           <div>
-            {project.github_url && (
-              <a target="_blank" href={project.github_url}>
-                See the code.
-              </a>
-            )}
+            {project.github_url &&
+              (Array.isArray(project.github_url) ? (
+                <div className="flex flex-col">
+                  {project.github_url.map((url, i) => (
+                    <a key={i} target="_blank" href={url}>
+                      See the code.
+                    </a>
+                  ))}
+                </div>
+              ) : (
+                <a target="_blank" href={project.github_url}>
+                  See the code.
+                </a>
+              ))}
           </div>
         </footer>
       </div>

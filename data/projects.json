@@ -1,51 +1,59 @@
 [
   {
-    "name":"Wouter Kühne",
-    "url":"https://wouterkuhne.com/",
-    "image_url":"/images/wouter_kuhne.png",
-    "github_url":"",
-    "description":"A portfolio site for an outstanding Jazz Drummer based in Amsterdam.  Built using Next JS with a Strapi CMS for client editability.",
-    "tech":"Next13 | Strapi | Typescript | Tailwind | Google API"
+    "name": "Colour Collector",
+    "url": "https://colour-collector.netlify.app/",
+    "image_url": "/images/colour_collector_vert.png",
+    "github_url": [
+      "https://github.com/nicodann/colour-collector",
+      "https://github.com/nicodann/colour-collector-api"
+    ],
+    "description": "Describe a scene or a feeling, and Colour Collector turns it into five words that capture its rhythm, tempo and energy, each paired with a colour. Frontend built with React/Typescipt, backend in Go.",
+    "tech": "React | Typescript | Go | Claude Haiku 4.5"
   },
   {
-    "name":"handydown", 
-    "url":"https://handydown.netlify.app/",
-    "image_url":"/images/handydown.png",
-    "github_url":"https://github.com/nicodann/handydown",
-    "description":
-      "A Full-Stack CRUD App for donating used youth athletic equipment that your family has outgrown. Like a buy-and-sell without the money.  Built with co-developer Todd Demone. ",
-     "tech":"React | MUI | Node | Express | Sequelize | Postgres"
+    "name": "Wouter Kühne",
+    "url": "https://wouterkuhne.com/",
+    "image_url": "/images/wouter_kuhne.png",
+    "github_url": "",
+    "description": "A portfolio site for an outstanding Jazz Drummer based in Amsterdam.  Built using Next JS with a Strapi CMS for client editability.",
+    "tech": "Next13 | Strapi | Typescript | Tailwind | Google API"
   },
   {
-    "name": "PlotTwist", 
-    "image_url":"",
-    "github_url":"https://github.com/todd-demone/PlotTwist",
-    "description":
-      "PlotTwist is a full-stack social app that allows users to collaborate on writing a short story. Built with Co-developer Todd Demone.",
-    "tech":""
+    "name": "handydown",
+    "url": "https://handydown.netlify.app/",
+    "image_url": "/images/handydown.png",
+    "github_url": "https://github.com/nicodann/handydown",
+    "description": "A Full-Stack CRUD App for donating used youth athletic equipment that your family has outgrown. Like a buy-and-sell without the money.  Built with co-developer Todd Demone. ",
+    "tech": "React | MUI | Node | Express | Sequelize | Postgres"
   },
   {
-    "name":"scheduler", 
-    "image_url":"/images/scheduler.png",
-    "github_url":"https://github.com/nicodann/scheduler",
-    "description":
-      "A Dynamic Interview Scheduler App",
-     "tech":"React, Bootstrap, SASS, Testing: End-to-End with Cypress and Components with Storybook"
+    "name": "PlotTwist",
+    "image_url": "",
+    "github_url": "https://github.com/todd-demone/PlotTwist",
+    "description": "PlotTwist is a full-stack social app that allows users to collaborate on writing a short story. Built with Co-developer Todd Demone.",
+    "tech": ""
   },
   {
-    "name":"Nico Dann Drums",
-    "url":"https://www.nicodann.com",
-    "image_url":"/images/Nico_Dann_drums.png",
-    "github_url":"https://github.com/nicodann/nicodanndotcom",
-    "description":"My personal artist page.",
-    "tech":"React | React Router | Sass | Typescript | Tailwind | Google API"
+    "name": "scheduler",
+    "image_url": "/images/scheduler.png",
+    "github_url": "https://github.com/nicodann/scheduler",
+    "description": "A Dynamic Interview Scheduler App",
+    "tech": "React, Bootstrap, SASS, Testing: End-to-End with Cypress and Components with Storybook"
   },
   {
-    "name":"Bernice Music",
-    "url":"https://bernicemusic.com/",
-    "image_url":"/images/bernice_music.png",
-    "github_url":"",
-    "description":"A simple artist page built (years ago) using basic html/css/jquery",
-    "tech":"HTML | CSS | jQuery"
+    "name": "Nico Dann Drums",
+    "url": "https://www.nicodann.com",
+    "image_url": "/images/Nico_Dann_drums.png",
+    "github_url": "https://github.com/nicodann/nicodanndotcom",
+    "description": "My personal artist page.",
+    "tech": "React | React Router | Sass | Typescript | Tailwind | Google API"
+  },
+  {
+    "name": "Bernice Music",
+    "url": "https://bernicemusic.com/",
+    "image_url": "/images/bernice_music.png",
+    "github_url": "",
+    "description": "A simple artist page built (years ago) using basic html/css/jquery",
+    "tech": "HTML | CSS | jQuery"
   }
 ]
