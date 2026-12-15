@@ -4,8 +4,14 @@
     "url": "https://colour-collector.netlify.app/",
     "image_url": "/images/colour_collector_vert.png",
     "github_url": [
-      "https://github.com/nicodann/colour-collector",
-      "https://github.com/nicodann/colour-collector-api"
+      {
+        "title": "Frontend code",
+        "url": "https://github.com/nicodann/colour-collector"
+      },
+      {
+        "title": "Backend code",
+        "url": "https://github.com/nicodann/colour-collector-api"
+      }
     ],
     "description": "Describe a scene or a feeling, and Colour Collector turns it into five words that capture its rhythm, tempo and energy, each paired with a colour. Frontend built with React/Typescipt, backend in Go.",
     "tech": "React | Typescript | Go | Claude Haiku 4.5"

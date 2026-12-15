@@ -6,7 +6,7 @@ export default function ProjectCard({ project }: { project: Project }) {
     ? project.url
     : project.github_url
       ? Array.isArray(project.github_url)
-        ? project.github_url[0]
+        ? project.github_url[0].url
         : project.github_url
       : "";
 
@@ -72,9 +72,9 @@ export default function ProjectCard({ project }: { project: Project }) {
             {project.github_url &&
               (Array.isArray(project.github_url) ? (
                 <div className="flex flex-col">
-                  {project.github_url.map((url, i) => (
-                    <a key={i} target="_blank" href={url}>
-                      See the code.
+                  {project.github_url.map((url_object, i) => (
+                    <a key={i} target="_blank" href={url_object.url}>
+                      {url_object.title}
                     </a>
                   ))}
                 </div>
