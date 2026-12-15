@@ -50,7 +50,7 @@ export default function ProjectCard({ project }: { project: Project }) {
                 priority
               />
             </div>
-            <div className="flex flex-col flex-1 justify-between">
+            <div className="flex flex-col flex-1 gap-4">
               <p id="project_description" className="max-w-80">
                 {project.description}
               </p>

@@ -13,7 +13,7 @@
         "url": "https://github.com/nicodann/colour-collector-api"
       }
     ],
-    "description": "Describe a scene or a feeling, and Colour Collector turns it into five words that capture its rhythm, tempo and energy, each paired with a colour. Frontend built with React/Typescipt, backend in Go.",
+    "description": "Describe a scene or a feeling, and Colour Collector turns it into five words that capture its rhythm, tempo and energy, each paired with a colour. Frontend built with React/Typescipt, backend in Go. Uses Claude Haiku 4.5 for text-to-colour generation",
     "tech": "React | Typescript | Go | Claude Haiku 4.5"
   },
   {
