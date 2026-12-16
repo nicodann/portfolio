@@ -1,7 +1,7 @@
 [
   {
-    "name":"github",
-    "href":"https://github.com/nicodann"
+    "name": "github",
+    "href": "https://github.com/nicodann"
   },
   {
     "name": "linkedIn",
@@ -10,5 +10,9 @@
   {
     "name": "resume",
     "href": "#resume"
+  },
+  {
+    "name": "contact",
+    "href": "#contact"
   }
 ]

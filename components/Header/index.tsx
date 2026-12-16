@@ -4,6 +4,8 @@ import links from "@/data/links.json";
 import Link from "next/link";
 import { Dispatch, Fragment, SetStateAction, useState } from "react";
 
+type NavLink = (typeof links)[number];
+
 export default function Header({
   setSelectedResource,
 }: {
@@ -70,6 +72,14 @@ export default function Header({
     // incrementColourIndex();
     setCounter(1);
     setLetterMovedObject(initialLetterMovedObject);
+  };
+
+  const handleNavClick = (link: NavLink) => {
+    if (link.href.startsWith("#resume")) {
+      setSelectedResource("resume");
+    } else if (link.href.startsWith("#contact")) {
+      setSelectedResource("contact");
+    }
   };
 
   return (
@@ -193,14 +203,7 @@ export default function Header({
               {links.map((link, i) => (
                 <Fragment key={i}>
                   <h3 key={i}>
-                    <Link
-                      href={link.href}
-                      onClick={
-                        link.href.startsWith("#resume")
-                          ? () => setSelectedResource("resume")
-                          : undefined
-                      }
-                    >
+                    <Link href={link.href} onClick={() => handleNavClick(link)}>
                       {link.name}
                     </Link>
                   </h3>
